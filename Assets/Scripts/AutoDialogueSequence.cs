@@ -21,7 +21,8 @@ public class AutoDialogueSequence : MonoBehaviour
         public string setQuestID;
         public int newValue;
     }
-    //Animator _animator; //Eilaf
+
+    private Animator _animator; // elaif idea :D!!
 
     [Header("Targets")]
     public Transform player;
@@ -42,7 +43,8 @@ public class AutoDialogueSequence : MonoBehaviour
 
     void Start()
     {
-        //_animator = GameObject.GetComponent<Animator>(); //Eilaf
+        _animator = GetComponent<Animator>();
+
         if (player == null)
         {
             GameObject p = GameObject.FindGameObjectWithTag("Player");
@@ -53,10 +55,9 @@ public class AutoDialogueSequence : MonoBehaviour
 
     void Update()
     {
-
         if (StoryManager.Instance == null)
         {
-            if (Time.frameCount % 100 == 0) Debug.LogError("StoryManager is MISSING! Create an empty object and add StoryManager script.");
+            if (Time.frameCount % 100 == 0) Debug.LogError("StoryManager is MISSING!");
             return;
         }
 
@@ -90,7 +91,6 @@ public class AutoDialogueSequence : MonoBehaviour
         for (int i = 0; i < dialoguePhases.Count; i++)
         {
             DialoguePhase p = dialoguePhases[i];
-
             int currentVal = StoryManager.Instance.GetQuestStatus(p.checkQuestID);
 
             if (currentVal == p.requiredValue)
@@ -122,7 +122,7 @@ public class AutoDialogueSequence : MonoBehaviour
     IEnumerator PlayPhase(DialoguePhase phase)
     {
         isTalking = true;
-        //_animator.SetBool("IsTalking", true); //Eilaf
+        SetTalkingAnim(true);
 
         for (int i = currentLineIndex; i < phase.lines.Length; i++)
         {
@@ -134,6 +134,7 @@ public class AutoDialogueSequence : MonoBehaviour
 
         currentLineIndex++;
         isTalking = false;
+        SetTalkingAnim(false);
 
         if (phase.updateQuest)
         {
@@ -146,6 +147,7 @@ public class AutoDialogueSequence : MonoBehaviour
     {
         if (activeDialogueRoutine != null) StopCoroutine(activeDialogueRoutine);
         isTalking = false;
+        SetTalkingAnim(false);
 
         if (currentPhaseIndex != -1 && currentPhaseIndex < dialoguePhases.Count)
         {
@@ -164,11 +166,13 @@ public class AutoDialogueSequence : MonoBehaviour
             foreach (var line in phase.lines)
                 if (line != null) line.SetActive(false);
         }
+        SetTalkingAnim(false);
     }
 
     IEnumerator PlayRefusal()
     {
         isTalking = true;
+        SetTalkingAnim(true);
         if (refusalText != null)
         {
             refusalText.SetActive(true);
@@ -176,5 +180,14 @@ public class AutoDialogueSequence : MonoBehaviour
             refusalText.SetActive(false);
         }
         isTalking = false;
+        SetTalkingAnim(false);
+    }
+
+    void SetTalkingAnim(bool value)
+    {
+        if (_animator != null)
+        {
+            _animator.SetBool("isTalking", value);
+        }
     }
 }
