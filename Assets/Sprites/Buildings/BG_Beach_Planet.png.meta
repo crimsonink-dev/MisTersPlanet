@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: bb5f82c8dc4ac3c4da84f15163821f19
+guid: d5362e23692e9d54e8ca0479e75be898
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7975882629763456202
-    second: BG_PrincessTower-Sheet_0
-  - first:
-      213: -6602736290558851053
-    second: BG_PrincessTower-Sheet_1
-  - first:
-      213: -1325405641291133536
-    second: BG_PrincessTower-Sheet_2
+      213: 2932021595801028399
+    second: Beach_Planet_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -119,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BG_PrincessTower-Sheet_0
+      name: Beach_Planet_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 527
-        height: 1116
+        width: 1800
+        height: 1800
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -134,52 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 633adba9109ff4190800000000000000
-      internalID: -7975882629763456202
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG_PrincessTower-Sheet_1
-      rect:
-        serializedVersion: 2
-        x: 527
-        y: 0
-        width: 527
-        height: 1116
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 318c8a7935e5e54a0800000000000000
-      internalID: -6602736290558851053
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG_PrincessTower-Sheet_2
-      rect:
-        serializedVersion: 2
-        x: 1054
-        y: 0
-        width: 527
-        height: 1116
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0ad0b8f67963b9de0800000000000000
-      internalID: -1325405641291133536
+      spriteID: f278e7b5b12a0b820800000000000000
+      internalID: 2932021595801028399
       vertices: []
       indices: 
       edges: []
@@ -188,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 236b205941631ef4facbeb92865172f0
+    spriteID: fac095f8ec993ec41b65ac945785a764
     internalID: 0
     vertices: []
     indices: 
@@ -196,13 +146,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":527.0,"y":1116.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      BG_PrincessTower-Sheet_0: -7975882629763456202
-      BG_PrincessTower-Sheet_1: -6602736290558851053
-      BG_PrincessTower-Sheet_2: -1325405641291133536
+      Beach_Planet_0: 2932021595801028399
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

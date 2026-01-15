@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: b2818e0031c874d4bbb14d01de071638
+guid: a0591317a34976e45a83207f9219fe00
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 22196518628052414
-    second: BG_weeds-Sheet_0
-  - first:
-      213: 1902592191385736369
-    second: BG_weeds-Sheet_1
-  - first:
-      213: 3692205406756876219
-    second: BG_weeds-Sheet_2
+      213: 6190604890495880857
+    second: Standard_Planet_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -119,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BG_weeds-Sheet_0
+      name: Standard_Planet_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 189
-        height: 175
+        width: 1800
+        height: 1800
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -134,52 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ebd4318bd9bde4000800000000000000
-      internalID: 22196518628052414
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG_weeds-Sheet_1
-      rect:
-        serializedVersion: 2
-        x: 189
-        y: 0
-        width: 189
-        height: 175
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1b49af7848d576a10800000000000000
-      internalID: 1902592191385736369
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: BG_weeds-Sheet_2
-      rect:
-        serializedVersion: 2
-        x: 378
-        y: 0
-        width: 189
-        height: 175
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bbf258b51495d3330800000000000000
-      internalID: 3692205406756876219
+      spriteID: 99e8dc2495279e550800000000000000
+      internalID: 6190604890495880857
       vertices: []
       indices: 
       edges: []
@@ -188,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 3e07dc3ec8826304aa8ed104879ff125
+    spriteID: f19c315af8edf8b40b2f06e58a1837bc
     internalID: 0
     vertices: []
     indices: 
@@ -196,13 +146,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":189.0,"y":175.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      BG_weeds-Sheet_0: 22196518628052414
-      BG_weeds-Sheet_1: 1902592191385736369
-      BG_weeds-Sheet_2: 3692205406756876219
+      Standard_Planet_0: 6190604890495880857
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

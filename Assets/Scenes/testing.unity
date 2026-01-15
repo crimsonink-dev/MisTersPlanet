@@ -412,8 +412,9 @@ GameObject:
   - component: {fileID: 185611364}
   - component: {fileID: 185611363}
   - component: {fileID: 185611362}
+  - component: {fileID: 185611365}
   m_Layer: 0
-  m_Name: planetconcepttest_0 (1)
+  m_Name: Planet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -479,7 +480,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 5
-  m_Sprite: {fileID: 2527502987895614139, guid: b71fd7e1ac58ff9489ff3cdecbb51b8c, type: 3}
+  m_Sprite: {fileID: 6190604890495880857, guid: a0591317a34976e45a83207f9219fe00, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -506,6 +507,28 @@ Transform:
   - {fileID: 711355435}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &185611365
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 185611361}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c296d994a5d58ce4bbb8bb05da3b4fdb, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &228387814
 GameObject:
   m_ObjectHideFlags: 0
@@ -2646,13 +2669,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851490501}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.5313398, w: -0.8471588}
-  m_LocalPosition: {x: -2.5481853, y: 4.515665, z: 3.9714}
+  m_LocalRotation: {x: -0, y: -0, z: 0.6221625, w: -0.7828881}
+  m_LocalPosition: {x: -3.2, y: 4.03, z: 3.9714}
   m_LocalScale: {x: 0.7150501, y: 0.7150501, z: 0.71505004}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 711355435}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -64.192}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -76.948}
 --- !u!95 &851490503
 Animator:
   serializedVersion: 7
