@@ -22,7 +22,7 @@ public class AutoDialogueSequence : MonoBehaviour
         public int newValue;
     }
 
-    private Animator _animator; // elaif idea :D!!
+    private Animator _animator;
 
     [Header("Targets")]
     public Transform player;
@@ -55,11 +55,7 @@ public class AutoDialogueSequence : MonoBehaviour
 
     void Update()
     {
-        if (StoryManager.Instance == null)
-        {
-            if (Time.frameCount % 100 == 0) Debug.LogError("StoryManager is MISSING!");
-            return;
-        }
+        if (StoryManager.Instance == null) return;
 
         if (player == null) return;
 
