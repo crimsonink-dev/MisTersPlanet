@@ -1,13 +1,16 @@
 fileFormatVersion: 2
-guid: 591ce666dc93c0840a973a97a466d6d0
+guid: 3bf0f0890ebe06c4e89b4ca2c39b8bc1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 9168480754366346216
-    second: Beach_OldmanHouse-Sheet_0
+      213: 1905186413583398904
+    second: BG_Beach_OldmanHourse_0
   - first:
-      213: 8884988539996746370
-    second: Beach_OldmanHouse-Sheet_1
+      213: 7925211795355948329
+    second: BG_Beach_OldmanHourse_1
+  - first:
+      213: 5088412115306458338
+    second: BG_Beach_OldmanHourse_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,13 +119,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Beach_OldmanHouse-Sheet_0
+      name: BG_Beach_OldmanHourse_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 230
-        height: 350
+        width: 645
+        height: 980
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -131,20 +134,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8e3f20e5bacfc3f70800000000000000
-      internalID: 9168480754366346216
+      spriteID: 8f7f984f2f4907a10800000000000000
+      internalID: 1905186413583398904
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Beach_OldmanHouse-Sheet_1
+      name: BG_Beach_OldmanHourse_1
       rect:
         serializedVersion: 2
-        x: 230
+        x: 645
         y: 0
-        width: 230
-        height: 350
+        width: 645
+        height: 980
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -153,30 +156,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2823cef9002dd4b70800000000000000
-      internalID: 8884988539996746370
+      spriteID: 9255de763220cfd60800000000000000
+      internalID: 7925211795355948329
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Beach_OldmanHouse-Sheet_2
+      name: BG_Beach_OldmanHourse_2
       rect:
         serializedVersion: 2
-        x: 460
+        x: 1290
         y: 0
-        width: 230
-        height: 350
+        width: 645
+        height: 980
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a52104abb164f334c9bf7246936c71be
-      internalID: -943653012
+      spriteID: 2eca2abfbdbad9640800000000000000
+      internalID: 5088412115306458338
       vertices: []
       indices: 
       edges: []
@@ -185,7 +188,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: e3f4517533ddc944884b1c2681b38ff1
+    spriteID: a1c00adc48d8f224f95ff2a29610d1ae
     internalID: 0
     vertices: []
     indices: 
@@ -195,11 +198,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":230.0,"y":350.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":645.0,"y":980.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Beach_OldmanHouse-Sheet_0: 9168480754366346216
-      Beach_OldmanHouse-Sheet_1: 8884988539996746370
-      Beach_OldmanHouse-Sheet_2: -943653012
+      BG_Beach_OldmanHourse_0: 1905186413583398904
+      BG_Beach_OldmanHourse_1: 7925211795355948329
+      BG_Beach_OldmanHourse_2: 5088412115306458338
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
