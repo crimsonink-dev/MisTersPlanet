@@ -329,7 +329,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a52c39dc9734bb4e8d06e713bbb57cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuController
-  audioMixer: {fileID: 0}
+  audioMixer: {fileID: 24100000, guid: 27a02dd9665e78442a3d2667859832a6, type: 2}
 --- !u!4 &813098813
 Transform:
   m_ObjectHideFlags: 0
