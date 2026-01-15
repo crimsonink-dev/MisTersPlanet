@@ -1,0 +1,345 @@
+fileFormatVersion: 2
+guid: ba7e57f3955a2af46b63f0520e69d0f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5638277784324107481
+    second: MainMenu_Logo-Sheet_0
+  - first:
+      213: -6107841932872628777
+    second: MainMenu_Logo-Sheet_1
+  - first:
+      213: -4606793891912829415
+    second: MainMenu_Logo-Sheet_2
+  - first:
+      213: -8501993845649900350
+    second: MainMenu_Logo-Sheet_3
+  - first:
+      213: -2801180852914072478
+    second: MainMenu_Logo-Sheet_4
+  - first:
+      213: -1262421795770644095
+    second: MainMenu_Logo-Sheet_5
+  - first:
+      213: 6217177100848333734
+    second: MainMenu_Logo-Sheet_6
+  - first:
+      213: -1789022978808744885
+    second: MainMenu_Logo-Sheet_7
+  - first:
+      213: -5400633811853295189
+    second: MainMenu_Logo-Sheet_8
+  - first:
+      213: -7415798623769235865
+    second: MainMenu_Logo-Sheet_9
+  - first:
+      213: -7378181691140644235
+    second: MainMenu_Logo-Sheet_10
+  - first:
+      213: 5844823007930836089
+    second: MainMenu_Logo-Sheet_11
+  - first:
+      213: 4963475994706299180
+    second: MainMenu_Logo-Sheet_12
+  - first:
+      213: 7615870015913026122
+    second: MainMenu_Logo-Sheet_13
+  - first:
+      213: 8497654530384203371
+    second: MainMenu_Logo-Sheet_14
+  - first:
+      213: -5787765214279936733
+    second: MainMenu_Logo-Sheet_15
+  - first:
+      213: -5868183331815663407
+    second: MainMenu_Logo-Sheet_16
+  - first:
+      213: 5812634127862233472
+    second: MainMenu_Logo-Sheet_17
+  - first:
+      213: -3285670553877209067
+    second: MainMenu_Logo-Sheet_18
+  - first:
+      213: -6108653624521846829
+    second: MainMenu_Logo-Sheet_19
+  - first:
+      213: -6564958251728911319
+    second: MainMenu_Logo-Sheet_20
+  - first:
+      213: -8532268312802088604
+    second: MainMenu_Logo-Sheet_21
+  - first:
+      213: -6531607378755320150
+    second: MainMenu_Logo-Sheet_22
+  - first:
+      213: 4901988680736792692
+    second: MainMenu_Logo-Sheet_23
+  - first:
+      213: 8655672982471082892
+    second: MainMenu_Logo-Sheet_24
+  - first:
+      213: 4192549718503293452
+    second: MainMenu_Logo-Sheet_25
+  - first:
+      213: -2362096674498974379
+    second: MainMenu_Logo-Sheet_26
+  - first:
+      213: -7945704871997918034
+    second: MainMenu_Logo-Sheet_27
+  - first:
+      213: 2686081657937247667
+    second: MainMenu_Logo-Sheet_28
+  - first:
+      213: 4774955520049546331
+    second: MainMenu_Logo-Sheet_29
+  - first:
+      213: -2980812033843921245
+    second: MainMenu_Logo-Sheet_30
+  - first:
+      213: -5391194304904555036
+    second: MainMenu_Logo-Sheet_31
+  - first:
+      213: 7596082727088841992
+    second: MainMenu_Logo-Sheet_32
+  - first:
+      213: 1966017974964605819
+    second: MainMenu_Logo-Sheet_33
+  - first:
+      213: 4945441621828001838
+    second: MainMenu_Logo-Sheet_34
+  - first:
+      213: -4362413870121953528
+    second: MainMenu_Logo-Sheet_35
+  - first:
+      213: -7524891482909976215
+    second: MainMenu_Logo-Sheet_36
+  - first:
+      213: -2776143130992552131
+    second: MainMenu_Logo-Sheet_37
+  - first:
+      213: 1856593753323302517
+    second: MainMenu_Logo-Sheet_38
+  - first:
+      213: 3204546068041421864
+    second: MainMenu_Logo-Sheet_39
+  - first:
+      213: 1949221961585107541
+    second: MainMenu_Logo-Sheet_40
+  - first:
+      213: -9059336510753490051
+    second: MainMenu_Logo-Sheet_41
+  - first:
+      213: -5902781661716161961
+    second: MainMenu_Logo-Sheet_42
+  - first:
+      213: 1038704261583544626
+    second: MainMenu_Logo-Sheet_43
+  - first:
+      213: 4770297428037984494
+    second: MainMenu_Logo-Sheet_44
+  - first:
+      213: -8918924737814601567
+    second: MainMenu_Logo-Sheet_45
+  - first:
+      213: -4863190758210832534
+    second: MainMenu_Logo-Sheet_46
+  - first:
+      213: 470002620508464298
+    second: MainMenu_Logo-Sheet_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MainMenu_Logo-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1097
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc6d9f95cf2f3e40800000000000000
+      internalID: 5638277784324107481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu_Logo-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 0
+        width: 1097
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d544ee6f169c3ba0800000000000000
+      internalID: -6107841932872628777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenu_Logo-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 0
+        width: 1097
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916b817fc516110c0800000000000000
+      internalID: -4606793891912829415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: edb8517dcdcbffa4db985312c4aeba7f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1097.0,"y":426.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MainMenu_Logo-Sheet_0: 5638277784324107481
+      MainMenu_Logo-Sheet_1: -6107841932872628777
+      MainMenu_Logo-Sheet_2: -4606793891912829415
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
