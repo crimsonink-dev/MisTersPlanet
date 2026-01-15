@@ -9704,7 +9704,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 3744361955250372591, guid: d7927598dca2f04409e21c6f40db586c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -12536,7 +12536,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 24300002, guid: 27a02dd9665e78442a3d2667859832a6, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: e3feb60d3d15584438e8ac50b317f262, type: 3}
+  m_Resource: {fileID: 8300000, guid: e6a3c2fe607bdb440ae2f77af8d98711, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
