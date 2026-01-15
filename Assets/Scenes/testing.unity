@@ -567,7 +567,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a26e924dcdee12a4c9949c01f802da0f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetRotator
-  rotationSpeed: 100
+  rotationSpeed: 50
 --- !u!212 &185611363
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2461,6 +2461,7 @@ Transform:
   - {fileID: 4778183}
   - {fileID: 736585609}
   - {fileID: 1087060349}
+  - {fileID: 1091663449}
   m_Father: {fileID: 185611364}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &736585608
@@ -3525,7 +3526,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1154706641}
-  m_Father: {fileID: 1227183112}
+  m_Father: {fileID: 711355435}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -4142,8 +4143,7 @@ Transform:
   m_LocalPosition: {x: -0.17469, y: -0.92375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1091663449}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1238581425
